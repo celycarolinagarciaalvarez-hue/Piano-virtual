@@ -1,0 +1,134 @@
+/* ================= BODY ================= */
+body {
+    background: url('fondito.jpeg') no-repeat center center;
+    background-size: cover;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:100vh;
+    margin:0;
+    font-family: 'Segoe UI', sans-serif;
+    flex-direction:column;
+    color:#4b0d4a; /* color de texto elegante que combina */
+}
+
+/* ================= LOGO ================= */
+.logo {
+    margin-bottom: 5px; 
+    width: 350px;        
+    height: auto;
+    display: block;
+    object-fit: contain;
+}
+
+/* ================= MARCO DEL PIANO ================= */
+.piano {
+    position: relative;
+    display: flex;
+    padding: 30px;
+    background: radial-gradient(circle at top left, #ff9ccd, #ff6fb5, #ff4da6);
+    border-radius: 60px; /* súper curveado */
+    box-shadow:
+        inset 0 0 50px rgba(255,255,255,0.6),
+        0 25px 70px rgba(0,0,0,0.5);
+    transform: rotateX(5deg); /* efecto 3D sutil */
+    max-width: 1400px; /* más grande */
+}
+
+/* ================= TECLAS BLANCAS ================= */
+.key {
+    width: 100px; /* más grande */
+    height: 400px; /* más alto */
+    background: linear-gradient(to bottom, #fff, #ffe6f2);
+    border: 2px solid #ff69b4;
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+    cursor: pointer;
+    user-select: none;
+    color: #cc0066;
+    font-weight: bold;
+    font-size: 20px;
+    border-radius: 0 0 25px 25px; /* curvas elegantes */
+    margin: 0 4px;
+    box-shadow:
+        inset 0 -5px 20px rgba(0,0,0,0.2),
+        0 12px 25px rgba(255,77,166,0.4);
+    transition: 0.1s;
+}
+
+/* ================= PRESION TECLAS ================= */
+.key:active {
+    transform: translateY(8px) scale(0.97);
+    box-shadow:
+        inset 0 5px 25px rgba(0,0,0,0.5);
+}
+
+/* ================= TECLAS NEGRAS ================= */
+.black {
+    position: absolute;
+    width: 60px;
+    height: 250px;
+    background: linear-gradient(to bottom, #ff4da6, #a00050);
+    color: white;
+    z-index: 5;
+    border-radius: 0 0 15px 15px;
+    box-shadow:
+        inset 0 -5px 20px rgba(0,0,0,0.5),
+        0 10px 20px rgba(255,0,128,0.5);
+}
+
+/* ================= BOTONES ================= */
+button {
+    margin-top:45px;
+    padding:18px 55px;
+    font-size:20px;
+    cursor:pointer;
+    border:none;
+    border-radius:40px;
+    color:white;
+    font-weight:bold;
+    letter-spacing:1px;
+    box-shadow:0 12px 35px rgba(0,0,0,0.3);
+    transition:0.3s;
+}
+
+/* Colores melón / rosa para cada botón */
+button:nth-child(1) {
+    background: linear-gradient(45deg, #ffb07c, #ff8c69); /* melón suave */
+}
+button:nth-child(2) {
+    background: linear-gradient(45deg, #ff7f7f, #ff4d6d); /* coral rosado */
+}
+button:nth-child(3) {
+    background: linear-gradient(45deg, #ffb6c1, #ff69b4); /* rosa pastel a rosa intenso */
+}
+button:nth-child(4) {
+    background: linear-gradient(45deg, #ffa07a, #ff6347); /* salmón cálido */
+}
+button:nth-child(5) {
+    background: linear-gradient(45deg, #ff8da0, #ff4da6); /* rosa melón vibrante */
+}
+
+/* Hover para todos los botones */
+button:hover {
+    transform: scale(1.08) rotate(-1deg);
+    box-shadow: 0 15px 40px rgba(0,0,0,0.5);
+}
+
+/* ================= FIRMA ================= */
+.firma {
+    position: fixed;
+    top: 20px;
+    right: 20px;
+    font-family: 'Segoe UI', sans-serif;
+    font-weight: bold;
+    font-size: 32px;
+    color: #ffffff;
+    text-shadow: 0 2px 12px rgba(0,0,0,0.8), 0 0 15px rgba(106,13,173,0.6);
+    background: rgba(106,13,173,0.6); /* lila transparente */
+    padding: 12px 16px;
+    border-radius: 20px;
+    z-index: 9999;
+    letter-spacing: 2px;
+}
