@@ -1,0 +1,7 @@
+services:
+  piano:
+    build: .
+    container_name: piano_rosa
+    ports:
+      - "8000:80"
+    restart: unless-stopped

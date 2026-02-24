@@ -1,0 +1,11 @@
+text
+piano/
+├── .env                
+├── .env.example       
+├── .gitignore          
+├── Dockerfile
+├── docker-compose.yml
+├── index.html
+├── script.js 
+├── piano_project/      
+├── style.css  
